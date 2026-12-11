@@ -2,6 +2,10 @@
 
 A ReactJS web application featuring two classic games with a modern, responsive UI.
 
+## Live Demo
+
+[Play the Game Hub](https://bhardwaj2000.github.io/tic-tac-toe/)
+
 ## Games Included
 
 ### 1. Tic-Tac-Toe
