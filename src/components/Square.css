@@ -1,0 +1,88 @@
+/* ============================================
+   SQUARE STYLES
+   ============================================ */
+
+.square {
+  width: 110px;
+  height: 110px;
+  background: var(--card-bg);
+  border: 2px solid var(--card-border);
+  border-radius: 14px;
+  font-size: 2.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  backdrop-filter: blur(4px);
+  position: relative;
+}
+
+/* ---- Hover effect (only when empty) ---- */
+
+.square:not(.square--x):not(.square--o):hover {
+  background: rgba(138, 43, 226, 0.2);
+  border-color: rgba(138, 43, 226, 0.5);
+  transform: scale(1.04);
+  box-shadow: 0 0 18px rgba(138, 43, 226, 0.35);
+}
+
+/* ---- Active (pressed) state ---- */
+
+.square:active:not(.square--x):not(.square--o) {
+  transform: scale(0.96);
+}
+
+/* ---- Disallow cursor on filled squares ---- */
+
+.square--x,
+.square--o {
+  cursor: default;
+}
+
+/* ---- X styling ---- */
+
+.square--x {
+  color: #ff5252;
+  text-shadow: 0 0 12px rgba(255, 82, 82, 0.6), 0 0 24px rgba(255, 82, 82, 0.3);
+}
+
+/* ---- O styling ---- */
+
+.square--o {
+  color: #448aff;
+  text-shadow: 0 0 12px rgba(68, 138, 255, 0.6), 0 0 24px rgba(68, 138, 255, 0.3);
+}
+
+/* ---- Winning highlight ---- */
+
+.square--winning {
+  animation: winGlow 0.6s ease-in-out infinite alternate;
+  border-color: #ffd740;
+}
+
+@keyframes winGlow {
+  from {
+    background: rgba(255, 215, 64, 0.15);
+    box-shadow: 0 0 10px rgba(255, 215, 64, 0.4), 0 0 20px rgba(255, 215, 64, 0.2);
+  }
+
+  to {
+    background: rgba(255, 215, 64, 0.3);
+    box-shadow: 0 0 20px rgba(255, 215, 64, 0.7), 0 0 40px rgba(255, 215, 64, 0.4);
+  }
+}
+
+/* ---- Responsive ---- */
+
+@media (max-width: 500px) {
+  .square {
+    width: 85px;
+    height: 85px;
+    font-size: 2.2rem;
+    border-radius: 10px;
+  }
+}

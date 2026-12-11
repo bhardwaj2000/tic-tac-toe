@@ -1,0 +1,65 @@
+/* ============================================
+   GLOBAL RESET & BASE STYLES
+   ============================================ */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  /* Dark theme (default) */
+  --bg-primary: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  --text-primary: #e0e0e0;
+  --text-secondary: #cccccc;
+  --text-muted: #aaaaaa;
+  --card-bg: rgba(255, 255, 255, 0.08);
+  --card-border: rgba(255, 255, 255, 0.15);
+  --card-hover-bg: rgba(255, 255, 255, 0.12);
+  --button-primary: linear-gradient(135deg, #6a1b9a, #8e24aa);
+  --button-primary-hover: linear-gradient(135deg, #7b1fa2, #9c27b0);
+  --accent-color: rgba(138, 43, 226, 0.6);
+  --accent-light: rgba(138, 43, 226, 0.3);
+}
+
+.light-theme {
+  --bg-primary: linear-gradient(135deg, #e8e8e8, #d4d4d4, #c0c0c0);
+  --text-primary: #1a1a1a;
+  --text-secondary: #333333;
+  --text-muted: #555555;
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --card-border: rgba(0, 0, 0, 0.15);
+  --card-hover-bg: rgba(255, 255, 255, 1);
+  --button-primary: linear-gradient(135deg, #6d28d9, #5b21b6);
+  --button-primary-hover: linear-gradient(135deg, #7c3aed, #6d28d9);
+  --accent-color: rgba(109, 40, 217, 0.8);
+  --accent-light: rgba(109, 40, 217, 0.4);
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell',
+    'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background: var(--bg-primary);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--text-primary);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
