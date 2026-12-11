@@ -8,7 +8,7 @@ import RMCSGame from './pages/RMCSGame';
 function App() {
   return (
     <ThemeProvider>
-      <Router>
+      <Router basename={process.env.PUBLIC_URL || '/'}>
         <div className="app-container">
           <Routes>
             <Route path="/" element={<HomeScreen />} />
